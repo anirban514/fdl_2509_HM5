@@ -1,0 +1,12 @@
+
+.first{
+    color: red;
+    font-size: 50px;
+    background-color: #B2BEB5;
+    font-family: 'Supermercado One', cursive;
+}
+    .2nd{
+        align=center;
+        display: flex;
+        justify-content: center;
+    }
